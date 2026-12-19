@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gmuqloatyx.github.io/blind-descent-performance-optimizer/sitemap.xml
